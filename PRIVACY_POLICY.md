@@ -67,7 +67,7 @@ If the EU General Data Protection Regulation (GDPR) applies to you, we rely on t
 
 - **Performing our contract with you** (Art. 6(1)(b)): Running your account and the features you use.
 - **Your consent** (Art. 6(1)(a)): Calendar access and push notifications. You can withdraw consent at any time in your device settings.
-- **Our legitimate interests** (Art. 6(1)(f)): Keeping the App secure, preventing abuse and handling reports.
+- **Our legitimate interests** (Art. 6(1)(f)): Keeping the App secure, preventing abuse, handling reports and showing the web pages for public event links.
 - **Legal obligations** (Art. 6(1)(c)): Where the law requires us to keep or disclose information.
 
 ## Who Can See Your Information
@@ -84,12 +84,21 @@ If the EU General Data Protection Regulation (GDPR) applies to you, we rely on t
 
 If you share an event or an invitation outside the App, the text you send can include your name and the event's title and description. The service you share it through handles it under its own privacy policy.
 
+### Public Event Links
+
+A host, an accepted co-host or a guest can create a public link to an event. If the guests were picked by hand, only the host and co-hosts can. Anyone who has the link can open it in a browser, without an account.
+
+The page shows the event's title, date, time and number of free spots, the host's first name, and whether the event was cancelled. It never shows the place, the description or the guests. The link stops working at 4:00 in the morning (German time) after the event.
+
+If you ask to join through a link, we store your user ID, the event, the time and the status of your request, and the host and co-hosts see your display name and avatar. If they accept, you become a participant and we delete the request. If they decline, we keep it until the event is over, so that you cannot ask again.
+
 ### Service Providers
 
 We use the following providers:
 
 - **Google (Firebase)**: Authentication, Cloud Firestore (database), Cloud Functions (server tasks), Cloud Messaging (notifications) and App Check (protection against abuse). See Google's Privacy Policy: https://policies.google.com/privacy
 - **Apple**: Sign in with Apple, delivery of push notifications, and App Attest, which confirms that requests come from the genuine App. See Apple's Privacy Policy: https://www.apple.com/legal/privacy/
+- **Netlify**: Hosting of the web pages for public event links. When someone opens such a page, Netlify processes technical data such as the IP address, and the event details shown on the page pass through its servers. See Netlify's Privacy Statement: https://www.netlify.com/privacy/
 
 ### Legal Reasons and Business Transfers
 
@@ -99,13 +108,13 @@ We do not sell your personal information.
 
 ## Where Your Information Is Stored
 
-Our main database is located in the European Union. Some processing, including sign-in and our server functions, takes place in the United States, and Google and Apple may process data in other countries. Google's data processing terms include safeguards for these transfers, such as the European Commission's Standard Contractual Clauses.
+Our main database is located in the European Union. Some processing, including sign-in and our server functions, takes place in the United States, and Google, Apple and Netlify may process data in other countries. Google's data processing terms include safeguards for these transfers, such as the European Commission's Standard Contractual Clauses. Netlify is certified under the EU-U.S. Data Privacy Framework.
 
 Data is encrypted in transit and at rest. No system is completely secure.
 
 ## How Long We Keep Your Information
 
-We keep your information for as long as you have an account. We do not currently delete old events, messages or notifications automatically. If a host deletes an event, the event is removed, but its chat messages may remain in our database.
+We keep your information for as long as you have an account. We do not currently delete old events, messages or notifications automatically. Public event links and requests to join are deleted the night after the event. If a host deletes an event, the event is removed, but its chat messages may remain in our database.
 
 ## Deleting Your Account
 
@@ -115,7 +124,7 @@ You can delete your account in the App under Settings > Delete Account. This can
 
 - Your sign-in account, including your email address
 - Your username, avatar, profile location, amigos list, blocked users list and push notification token
-- Your amigo requests, co-host requests and notifications, and notifications to other users that name you
+- Your amigo requests, co-host requests, requests to join events and notifications, and notifications to other users that name you
 - Your name in events, tasks, invitations and groups
 
 Your display name is replaced with "Deleted User" on your profile, on events you hosted, in mentions, and as the sender of your messages. You are removed from groups and from events you joined or co-hosted. Events you host are cancelled.
